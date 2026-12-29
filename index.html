@@ -8,7 +8,8 @@ body{margin:0;font-family:Arial;background:#052e1b;color:#142014;overflow-x:hidd
 .page{display:none;background:#fffdf4;min-height:82vh;border-radius:8px 22px 22px 8px;padding:28px 22px;box-shadow:12px 12px 35px #0008;transform-origin:left center}
 .page.active{display:block;animation:flip .8s ease}
 @keyframes flip{from{transform:rotateY(-85deg);opacity:.2}to{transform:rotateY(0);opacity:1}}
-.cover{background:#006b3f;color:#fff;text-align:center}
+.cover{background:linear-gradient(90deg,#008751 0 33%,#ffffff 33% 67%,#008751 67% 100%);color:#fff;text-align:center}
+.cover h1,.cover h2,.cover p{text-shadow:2px 2px 6px #000,0 0 12px #000}
 h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 .img{height:300px;overflow:hidden;border-radius:16px;margin:18px 0;position:relative;background:#dcefe2}
 .img img{width:100%;height:100%;object-fit:cover;animation:zoom 9s ease-in-out infinite alternate}
@@ -25,7 +26,7 @@ h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 .floatrow{display:flex;gap:14px;width:max-content;animation:floatmove 45s linear infinite}
 .floatrow figure{margin:0;width:210px}
 .floatrow img{width:210px;height:140px;object-fit:cover;border-radius:16px;box-shadow:0 10px 25px #0007;animation:bob 3s ease-in-out infinite alternate}
-.floatrow figcaption{color:#fff;font-weight:bold;margin-top:6px}
+.floatrow figcaption{color:#fff;font-weight:bold;margin-top:6px;text-shadow:1px 1px 4px #000}
 @keyframes floatmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes bob{from{transform:translateY(0) rotate(-1deg)}to{transform:translateY(-12px) rotate(1deg)}}
 .side{position:fixed;top:50%;transform:translateY(-50%);z-index:99;width:46px;height:46px;border-radius:50%;border:0;background:#ffd700;color:#006b3f;font-size:34px;font-weight:bold;line-height:1;box-shadow:0 4px 14px #0009;cursor:pointer}
@@ -35,7 +36,7 @@ h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 <button class="side" id="nextSide" onclick="move(1)">›</button>
 <div class="book" id="book">
 <section class="page cover active">
-<p>AFRICA RISING</p><h1>Nigeria Rising:<br>The $750 Billion Opportunity</h1>
+<h1>Nigeria Rising:<br>The $750 Billion Opportunity</h1>
 <h2>The New Nigeria: 230 Million Customers.<br>One Gateway to Africa.</h2>
 <div class="img"><img id="heroImg" src="https://rexclarkeadventures.com/wp-content/uploads/2024/10/Zuma-Rock-Nigeria-jpg.webp"><span id="heroCap">Zuma Rock</span></div>
 <p>Tinubu's Nigeria: Where We Were and Where We Are Now<br>35 reforms with evidence, and the investment opportunities they have opened.</p>
