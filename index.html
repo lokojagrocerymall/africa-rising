@@ -9,38 +9,31 @@ body{margin:0;font-family:Arial;background:#052e1b;color:#142014;overflow-x:hidd
 .page.active{display:block;animation:flip .8s ease}
 @keyframes flip{from{transform:rotateY(-85deg);opacity:.2}to{transform:rotateY(0);opacity:1}}
 .cover{background:#006b3f;color:#fff;text-align:center}
-h1{font-size:42px;line-height:1.1} h2{color:#006b3f}
-.cover h2{color:#ffd700}
-.img{height:300px;overflow:hidden;border-radius:16px;margin:18px 0}
+h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
+.img{height:300px;overflow:hidden;border-radius:16px;margin:18px 0;position:relative}
 .img img{width:100%;height:100%;object-fit:cover;animation:zoom 9s ease-in-out infinite alternate}
-@keyframes zoom{from{transform:scale(1) translateX(0)}to{transform:scale(1.18) translateX(-18px)}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.18) translateX(-18px)}}
+#heroCap{position:absolute;left:12px;bottom:12px;background:#000a;color:#fff;padding:8px 14px;border-radius:20px;font-weight:bold}
 .btn{background:#ffd700;border:0;padding:14px 24px;border-radius:30px;font-weight:bold;font-size:17px;margin:8px;cursor:pointer}
 .nav{text-align:center;padding:10px}.num{color:#fff;text-align:center}
 .card{background:#eef7ef;padding:16px;border-radius:14px;margin:12px 0}
 .floatwrap{overflow:hidden;margin:20px -22px}
-.floatrow{display:flex;gap:14px;width:max-content;animation:floatmove 22s linear infinite}
+.floatrow{display:flex;gap:14px;width:max-content;animation:floatmove 45s linear infinite}
 .floatrow figure{margin:0;width:210px}
 .floatrow img{width:210px;height:140px;object-fit:cover;border-radius:16px;box-shadow:0 10px 25px #0007;animation:bob 3s ease-in-out infinite alternate}
 .floatrow figcaption{color:#fff;font-weight:bold;margin-top:6px}
-@keyframes floatmove{from{transform:translateX(0)}to{transform:translateX(-55%)}}
+@keyframes floatmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes bob{from{transform:translateY(0) rotate(-1deg)}to{transform:translateY(-12px) rotate(1deg)}}
 </style></head><body>
-<div class="book" id="book">
+<div class="book">
 
 <section class="page cover active">
 <p>AFRICA RISING</p><h1>Nigeria Rising:<br>The $750 Billion Opportunity</h1>
 <h2>The New Nigeria: 230 Million Customers.<br>One Gateway to Africa.</h2>
-<div class="img"><img src="https://rexclarkeadventures.com/wp-content/uploads/2024/10/Zuma-Rock-Nigeria-jpg.webp"></div>
+<div class="img"><img id="heroImg" src="https://rexclarkeadventures.com/wp-content/uploads/2024/10/Zuma-Rock-Nigeria-jpg.webp"><span id="heroCap">Zuma Rock</span></div>
 <p>Tinubu's Nigeria: Where We Were and Where We Are Now<br>35 reforms with evidence, and the investment opportunities they have opened.</p>
-<div class="floatwrap"><div class="floatrow">
-<figure><img src="https://nigeriamedia.com.ng/wp-content/uploads/2026/03/b_320352.jpg"><figcaption>CBN, Abuja</figcaption></figure>
-<figure><img src="https://www.ekoatlantic.com/images/wp/hero.webp"><figcaption>Eko Atlantic, Lagos</figcaption></figure>
-<figure><img src="https://bridgetopglobal.com/img/journal/lekki-deep-sea-port.jpg"><figcaption>Lekki Deep Sea Port</figcaption></figure>
-<figure><img src="https://assets.thenewhumanitarian.org/s3fs-public/styles/responsive_large/public/images/2008051528.jpg.webp?itok=jj1njFk3"><figcaption>Kano Grain Market</figcaption></figure>
-<figure><img src="https://oxfordbusinessgroup.com/wp-content/uploads/2022/09/Capital-Market-_4-scaled.jpg"><figcaption>Nigerian Stock Exchange</figcaption></figure>
-<figure><img src="https://rexclarkeadventures.com/wp-content/uploads/2024/10/Zuma-Rock-Nigeria-jpg.webp"><figcaption>Zuma Rock</figcaption></figure>
-</div></div>
-<p><b>Tap Next Page to flip 👉</b></p>
+<div class="floatwrap"><div class="floatrow" id="floatRow"></div></div>
+<div><button class="btn" onclick="move(-1)">👈 Previous</button><button class="btn" onclick="move(1)">Next Page 👉</button></div>
 </section>
 
 <section class="page"><h2>Finance Is Rising</h2>
@@ -49,13 +42,13 @@ h1{font-size:42px;line-height:1.1} h2{color:#006b3f}
 <div class="card">100% foreign ownership in most sectors. Full repatriation of profits and capital.</div></section>
 
 <section class="page"><h2>Trade Is Rising</h2>
-<div class="img"><img src="https://lagosmetropolitan.com/wp-content/uploads/2020/07/10-container-ships-to-berth-at-APM-Terminals-as-25-vessels-call-at-Apapa-Port.jpg"></div>
-<p><b>Lagos Seaport.</b> Cranes offloading containers for 230 million customers, with AfCFTA access to 54 African countries and a National Single Window to cut paperwork.</p>
+<div class="img"><img src="https://bridgetopglobal.com/img/journal/lekki-deep-sea-port.jpg"></div>
+<p><b>Lekki Deep Sea Port, Lagos.</b> Cranes offloading containers for 230 million customers, with AfCFTA access to 54 African countries and a National Single Window to cut paperwork.</p>
 <div class="card">Produce in Nigeria. Sell to Africa.</div></section>
 
 <section class="page"><h2>Food Is Rising</h2>
 <div class="img"><img src="https://assets.thenewhumanitarian.org/s3fs-public/styles/responsive_large/public/images/2008051528.jpg.webp?itok=jj1njFk3"></div>
-<p><b>Kano Dawanau Grain Market.</b> Bags of grain piled high, traders transacting. One of Africa's biggest grain markets. 70 million+ hectares of arable land, a new Ministry of Livestock Development, and a $6.6 billion food import gap waiting for investors.</p>
+<p><b>Kano Dawanau Grain Market.</b> Bags of grain piled high, traders transacting. One of Africa's biggest grain markets, with vegetable, tomato, yam, onion, fish and cattle markets feeding 230 million people every day.</p>
 <div class="card">Agriculture, livestock, dairy, processing and storage.</div></section>
 
 <section class="page"><h2>The 35 Reforms</h2>
@@ -68,17 +61,34 @@ h1{font-size:42px;line-height:1.1} h2{color:#006b3f}
 <div class="card">Part 7: Electricity</div>
 <div class="card"><b>Part 8: Investment Opportunities for Foreigners</b></div>
 <p style="text-align:center">© 2026 Dr. B.</p></section>
-
 </div>
+
 <div class="num" id="num"></div>
-<div class="nav"><button class="btn" onclick="move(-1)">👈 Previous</button>
-<button class="btn" onclick="move(1)">Next Page 👉</button></div>
+<div class="nav" id="bottomNav"><button class="btn" onclick="move(-1)">👈 Previous</button><button class="btn" onclick="move(1)">Next Page 👉</button></div>
+
 <script>
+const pics=[
+["Zuma Rock","https://rexclarkeadventures.com/wp-content/uploads/2024/10/Zuma-Rock-Nigeria-jpg.webp"],
+["Mile 12 Vegetable Market, Lagos","https://twt-thumbs.washtimes.com/media/image/2024/02/17/Nigeria_Economy_Hardship_16710_s878x519.jpg?5bc07105b552f8cc6e3d983a793d0a2aa29e82f7"],
+["CBN, Abuja","https://nigeriamedia.com.ng/wp-content/uploads/2026/03/b_320352.jpg"],
+["Eko Atlantic, Lagos","https://www.ekoatlantic.com/images/wp/hero.webp"],
+["Lekki Deep Sea Port","https://bridgetopglobal.com/img/journal/lekki-deep-sea-port.jpg"],
+["Kano Grain Market","https://assets.thenewhumanitarian.org/s3fs-public/styles/responsive_large/public/images/2008051528.jpg.webp?itok=jj1njFk3"],
+["Tomato & Pepper Market","https://brandspurng.com/wp-content/uploads/2022/01/7d271e4414d8ffe07f5bfd39ed256bdb.jpg"],
+["Yam Market","https://nairametrics.com/wp-content/uploads/2023/03/Yam-e1678890593265.jpg"],
+["Onion Market","https://www.agroclimatenews.com/wp-content/uploads/2023/12/Onion-2.jpg"],
+["Fish Market, Lagos","https://worldfishcenter.org/sites/default/files/styles/larger_header/public/images/bg/news/Marketing%20fish%20in%20a%20local%20market%20in%20Lagos%2C%20Nigeria.jpg?itok=JMOTAI2W"],
+["Cattle Market","https://sportal365images.com/process/smp-images-production/pulse.ng/20122024/fd63ce6d-cefc-4c45-833c-9718dea08c40.jpeg?operations=fit(770:)"],
+["Nigerian Stock Exchange","https://oxfordbusinessgroup.com/wp-content/uploads/2022/09/Capital-Market-_4-scaled.jpg"]
+];
+document.getElementById('floatRow').innerHTML=[...pics,...pics].map(x=>`<figure><img src="${x[1]}"><figcaption>${x[0]}</figcaption></figure>`).join('');
+let h=0;setInterval(()=>{h=(h+1)%pics.length;heroImg.src=pics[h][1];heroCap.textContent=pics[h][0]},3500);
+
 let p=0,pages=document.querySelectorAll('.page');
 function show(){pages.forEach((x,i)=>x.classList.toggle('active',i==p));
-document.getElementById('num').textContent='Page '+(p+1)+' of '+pages.length;window.scrollTo(0,0)}
+num.textContent='Page '+(p+1)+' of '+pages.length;
+bottomNav.style.display=p==0?'none':'block';window.scrollTo(0,0)}
 function move(d){p=Math.min(pages.length-1,Math.max(0,p+d));show()}show();
 let sx=0;document.addEventListener('touchstart',e=>sx=e.touches[0].clientX);
-document.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-sx;
-if(dx<-60)move(1);if(dx>60)move(-1)});
+document.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-sx;if(dx<-60)move(1);if(dx>60)move(-1)});
 </script></body></html>
