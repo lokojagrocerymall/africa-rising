@@ -74,12 +74,12 @@ const pics=[
 ["Eko Atlantic, Lagos","https://www.ekoatlantic.com/images/wp/hero.webp"],
 ["Lekki Deep Sea Port","https://bridgetopglobal.com/img/journal/lekki-deep-sea-port.jpg"],
 ["Kano Grain Market","https://assets.thenewhumanitarian.org/s3fs-public/styles/responsive_large/public/images/2008051528.jpg.webp?itok=jj1njFk3"],
-["Tomato & Pepper Market","https://www.gatesfoundation.org/-/media/gfo/5ideas_articles/articles/20180814-ndidi-nwuneli-nigeria-agriculture-nutrition-malnutrition-aspen/20180813_optimist_agriculture_ga1280041_aa122912_1600x1000.jpg?rev=4d4f520ecb444859addb59f4b428dc97&w=800&hash=64CE6D441438D175A35FE5A39091CC17"],
+["Tomato & Pepper Market","https://blog.pricepally.com/wp-content/uploads/2023/04/1T7pYjzaUVeXpR3zoUxeJJA@2x.jpg"],
 ["Yam Market","https://foodprices.ng/media/reporter_uploads/reporter_2_8ded932ff0c9.png"],
 ["Onion Market","https://www.agroclimatenews.com/wp-content/uploads/2023/12/Onion-2.jpg"],
 ["Fish Market, Lagos","https://worldfishcenter.org/sites/default/files/styles/larger_header/public/images/bg/news/Marketing%20fish%20in%20a%20local%20market%20in%20Lagos%2C%20Nigeria.jpg?itok=JMOTAI2W"],
 ["Cattle Market","https://sportal365images.com/process/smp-images-production/pulse.ng/20122024/fd63ce6d-cefc-4c45-833c-9718dea08c40.jpeg?operations=fit(770:)"],
-["Nigerian Stock Exchange","https://oxfordbusinessgroup.com/wp-content/uploads/2022/09/Capital-Market-_4-scaled.jpg"]
+["Nigerian Stock Exchange","https://cdn.businessday.ng/2020/01/Nigerian-equities-1.png"]
 ];
 document.getElementById('floatRow').innerHTML=[...pics,...pics].map(x=>`<figure><img src="${x[1]}"><figcaption>${x[0]}</figcaption></figure>`).join('');
 let h=0;setInterval(()=>{h=(h+1)%pics.length;heroImg.src=pics[h][1];heroCap.textContent=pics[h][0]},3500);
