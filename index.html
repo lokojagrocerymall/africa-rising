@@ -28,7 +28,11 @@ h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 .floatrow figcaption{color:#fff;font-weight:bold;margin-top:6px}
 @keyframes floatmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes bob{from{transform:translateY(0) rotate(-1deg)}to{transform:translateY(-12px) rotate(1deg)}}
+.side{position:fixed;top:50%;transform:translateY(-50%);z-index:99;width:46px;height:46px;border-radius:50%;border:0;background:#ffd700;color:#006b3f;font-size:34px;font-weight:bold;line-height:1;box-shadow:0 4px 14px #0009;cursor:pointer}
+#prevSide{left:6px}#nextSide{right:6px}
 </style></head><body>
+<button class="side" id="prevSide" onclick="move(-1)">‹</button>
+<button class="side" id="nextSide" onclick="move(1)">›</button>
 <div class="book" id="book">
 <section class="page cover active">
 <p>AFRICA RISING</p><h1>Nigeria Rising:<br>The $750 Billion Opportunity</h1>
@@ -71,11 +75,17 @@ const parts=[
 ["19. Regional Development Commissions","https://fmino.gov.ng/wp-content/uploads/2025/08/Egnr.-Abubakar-Momoh.jpg","Regions left behind.","Commissions for all zones. Engr. Abubakar Momoh, Minister.","Regional infrastructure.","https://regionaldevelopment.gov.ng","regionaldevelopment.gov.ng"],
 ["20. Cutting Cost of Governance","https://www.thetidenewsonline.com/wp-content/uploads/2025/06/FB_IMG_1750961968945_1.jpg","Waste, overlapping agencies.","Travel delegations cut 60%, Oronsaye approved, performance bonds.","More money for services.","https://sgf.gov.ng","sgf.gov.ng"]]],
 ["Creating Business and Economic Opportunities","Investors, honest prices, one exchange rate, money in, money out, markets open.","https://thelensnews.com/wp-content/uploads/2024/08/tinubu_commissions_30_innoson_cng_powered_hybrid_buses_autojosh_1-1.jpg",[
-["21. Petrol Subsidy Removal","https://thewillnews.com/wp-content/uploads/2026/08/Fuel-Price-696x380.jpg","Subsidy cost ₦4.4tn in 2022, fraud and smuggling.","Ended. ₦15.8tn saved June 2023 to Dec 2025, shared to states and councils.","Fiscal space, local refining.","https://finance.gov.ng","finance.gov.ng"],
-["22. FX Unification, Backlog Cleared","https://newscentraltv.com/wp-content/uploads/2026/11/dollar-to-naira-transaction.webp","Many rates, gap over 60%, $7bn backlog trapped.","One rate, gap to single digits, backlog paid, repatriation restored. Reserves $34.4bn to about $54bn.","Import, export, repatriate profits.","https://cbn.gov.ng","cbn.gov.ng"],
-["23. CNG and Electric Vehicles","https://blog.petroleumprice.ng/wp-content/uploads/2024/09/CNG-2-petroleumprice.ng_-1024x683.jpg","11,500 CNG vehicles, about 7 stations in 2023.","Nearly 145,000 converted, 124+ stations, 415+ centres, 655 CNG buses, 40 EV buses, $2.6bn invested. Mandate expanded to EVs March 2026.","Gas, conversion kits, EV assembly, charging.","https://pci.gov.ng","pci.gov.ng"],
-["24. Stock Market, Securities Act, Global Indexes","https://oxfordbusinessgroup.com/wp-content/uploads/2022/08/NG_CM_Stock-exchange.jpg","Market about ₦30tn, outside global indexes.","About ₦159tn. Securities Act 2025. FTSE Frontier and J.P. Morgan return Sept 2026.","Shares, bonds, digital assets.","https://ngxgroup.com","ngxgroup.com"],
-["25. Stronger Banks, Capital Inflows","https://nigeriamedia.com.ng/wp-content/uploads/2026/03/b_320352.jpg","Weak bank capital, inflows $3.9bn in 2023.","33 banks raised ₦4.65tn. Inflows $23.2bn in 2025, FDI $4bn, highest since 2014.","Banking, lending, partnerships.","https://cbn.gov.ng","cbn.gov.ng"]]]
+["21. Petrol Subsidy Removal","https://thewillnews.com/wp-content/uploads/2026/08/Fuel-Price-696x380.jpg","Subsidy cost ₦4.4tn in 2022.","Ended. ₦15.8tn saved, shared to states and councils.","Fiscal space, local refining.","https://finance.gov.ng","finance.gov.ng"],
+["22. FX Unification, Backlog Cleared","https://newscentraltv.com/wp-content/uploads/2026/11/dollar-to-naira-transaction.webp","Many rates, gap over 60%, $7bn backlog.","One rate, gap to single digits, backlog paid, reserves about $54bn.","Import, export, repatriate.","https://cbn.gov.ng","cbn.gov.ng"],
+["23. CNG and Electric Vehicles","https://blog.petroleumprice.ng/wp-content/uploads/2024/09/CNG-2-petroleumprice.ng_-1024x683.jpg","11,500 CNG vehicles, about 7 stations in 2023.","Nearly 145,000 converted, 124+ stations, 415+ centres, 40 EV buses, $2.6bn invested.","Gas, kits, EV assembly, charging.","https://pci.gov.ng","pci.gov.ng"],
+["24. Stock Market, Securities Act, Global Indexes","https://oxfordbusinessgroup.com/wp-content/uploads/2022/08/NG_CM_Stock-exchange.jpg","Market about ₦30tn.","About ₦159tn. Securities Act 2025. FTSE and J.P. Morgan return.","Shares, bonds, digital assets.","https://ngxgroup.com","ngxgroup.com"],
+["25. Stronger Banks, Capital Inflows","https://nigeriamedia.com.ng/wp-content/uploads/2026/03/b_320352.jpg","Weak bank capital.","33 banks raised ₦4.65tn. Inflows $23.2bn in 2025, FDI $4bn.","Banking, lending.","https://cbn.gov.ng","cbn.gov.ng"]]],
+["Building Nigeria's Infrastructure","Investors, roads, rail, ports and internet connect 230 million customers.","https://d1jcea4y7xhp7l.cloudfront.net/wp-content/uploads/2025/01/Lagos-Calabar.jpg",[
+["26. Lagos-Calabar Coastal Highway","https://d1jcea4y7xhp7l.cloudfront.net/wp-content/uploads/2025/01/Lagos-Calabar.jpg","Coastal states poorly connected.","750km, 9 states, Section One open Dec 2025, Lot Two over 80%.","Logistics, tourism, real estate.","https://works.gov.ng","works.gov.ng"],
+["27. Sokoto-Badagry Superhighway","https://hitech-company.com/static/images/projects/sokoto-badagry-super-highway/kebbi-corridor-formation.jpg","North-West to South-West journey slow and costly.","1,068km Sokoto to Lagos, Kebbi section about 60%.","Agriculture, trade corridors.","https://works.gov.ng","works.gov.ng"],
+["28. Northern Rail Expansion","https://www.localengineering.org/media/projects/lagoskano-standard-gauge-railway/gallery/2_Kaduna_Kano_Rail_-_Railway_Pro.jpg","Rail projects stalled below 30%.","Kaduna-Kano about 90%, Kano-Katsina over 75%.","Freight, passenger rail.","https://nrc.gov.ng","nrc.gov.ng"],
+["29. Ports and Airports Modernisation","https://www.worldcargonews.com/wp-content/uploads/2026/09/Nigeria-Apapa-01.jpg","Congested ports, slow clearance.","Seaports modernising, port rail links, Murtala Muhammed remodel.","Shipping, aviation, logistics.","https://nigerianports.gov.ng","nigerianports.gov.ng"],
+["30. Project BRIDGE Fibre","https://hranews.ng/admin/uploads/426cacf57d349f7b1097bd43b9ed9ed3.png","Broadband concentrated in cities.","90,000km fibre to all 774 LGAs.","Internet, data centres, fintech.","https://fmcide.gov.ng","fmcide.gov.ng"]]]
 ];
 let html='';
 intro.forEach(x=>html+=`<section class="page"><h2>${x[0]}</h2><div class="img"><img referrerpolicy="no-referrer" src="${x[1]}"></div><p>${x[2]}</p><div class="card">${x[3]}</div></section>`);
@@ -86,7 +96,7 @@ part[3].forEach(x=>html+=`<section class="page"><h2>${x[0]}</h2><div class="img"
 html+=`<section class="page"><h2>The 35 Reforms</h2>
 <div class="card">✅ Making Life Easier for Nigerians</div><div class="card">✅ Naija No Go Carry Last</div>
 <div class="card">✅ Protecting Our Health</div><div class="card">✅ Changing How Government Works</div>
-<div class="card">✅ Creating Business and Economic Opportunities</div><div class="card">Building Nigeria's Infrastructure</div>
+<div class="card">✅ Creating Business and Economic Opportunities</div><div class="card">✅ Building Nigeria's Infrastructure</div>
 <div class="card">Electricity</div><div class="card"><b>Investment Opportunities for Foreigners</b></div></section>`;
 book.insertAdjacentHTML('beforeend',html);
 const pics=[
