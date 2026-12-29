@@ -15,13 +15,11 @@ h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.18) translateX(-18px)}}
 #heroCap{position:absolute;left:12px;bottom:12px;background:#000a;color:#fff;padding:8px 14px;border-radius:20px;font-weight:bold}
 .btn{background:#ffd700;border:0;padding:14px 20px;border-radius:30px;font-weight:bold;font-size:16px;margin:6px;cursor:pointer}
-.homebtn{background:#fff;color:#006b3f}
-.nav{text-align:center;padding:10px}.num{color:#fff;text-align:center}
+.homebtn{background:#fff;color:#006b3f}.nav{text-align:center;padding:10px}.num{color:#fff;text-align:center}
 .card{background:#eef7ef;padding:16px;border-radius:14px;margin:12px 0}
 .before{background:#fdecec;padding:16px;border-radius:14px;margin:12px 0;border-left:6px solid #c0392b}
 .now{background:#e8f7ee;padding:16px;border-radius:14px;margin:12px 0;border-left:6px solid #006b3f}
-.part{background:#006b3f;color:#fff;text-align:center}
-.part h2{color:#ffd700;font-size:36px}
+.part{background:#006b3f;color:#fff;text-align:center}.part h2{color:#ffd700;font-size:36px}
 .link{display:inline-block;background:#006b3f;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px 0}
 .floatwrap{overflow:hidden;margin:20px -22px}
 .floatrow{display:flex;gap:14px;width:max-content;animation:floatmove 45s linear infinite}
@@ -39,8 +37,7 @@ h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 <p>Tinubu's Nigeria: Where We Were and Where We Are Now<br>35 reforms with evidence, and the investment opportunities they have opened.</p>
 <div class="floatwrap"><div class="floatrow" id="floatRow"></div></div>
 <div><button class="btn" onclick="move(-1)">👈 Previous</button><button class="btn homebtn" onclick="goHome()">🏠 Homepage</button><button class="btn" onclick="move(1)">Next Page 👉</button></div>
-</section>
-</div>
+</section></div>
 <div class="num" id="num"></div>
 <div class="nav" id="bottomNav"><button class="btn" onclick="move(-1)">👈 Previous</button><button class="btn homebtn" onclick="goHome()">🏠 Homepage</button><button class="btn" onclick="move(1)">Next Page 👉</button></div>
 <script>
@@ -67,12 +64,18 @@ const parts=[
 ["13. Cheaper Dialysis","https://lifesupportmedicalcentre.org/wp-content/uploads/2025/12/medical-Lab.jpg","About ₦50,000 per session.","Up to 80% cut, ₦12,000 pilot, 5,106 patients.","Kidney care, devices.","https://health.gov.ng","health.gov.ng"],
 ["14. Cancer Medicine Subsidy","https://casefileng.com/wp-content/uploads/2026/02/World-Cancer-Day.webp","Medicines unaffordable.","80% subsidy, 710 patients enrolled.","Oncology, pharma manufacturing.","https://nhia.gov.ng","nhia.gov.ng"],
 ["15. Free 48-Hour Emergency Care","https://bcphr.org/wp-content/uploads/2021/12/UBTH-Paramedics-in-ambulance-1024x576.jpg","Treatment waited for payment.","Free 48 hours in 507 facilities, 15,000+ benefited.","Emergency medicine, ambulances.","https://health.gov.ng","health.gov.ng"]]],
-["Changing How Government Works","Investors, simpler tax, less red tape, accountability. Government that works makes business easier.","https://birs.bu.gov.ng/wp-content/uploads/2025/06/tinubu-tax.jpg",[
-["16. Four Tax Reform Laws","https://birs.bu.gov.ng/wp-content/uploads/2025/06/tinubu-tax.jpg","Multiple taxation, many collectors.","Passed June 2025, in force Jan 2026, single Nigeria Revenue Service.","Predictable tax for investors.","https://nrs.gov.ng","nrs.gov.ng"],
+["Changing How Government Works","Investors, simpler tax, less red tape, accountability.","https://birs.bu.gov.ng/wp-content/uploads/2025/06/tinubu-tax.jpg",[
+["16. Four Tax Reform Laws","https://birs.bu.gov.ng/wp-content/uploads/2025/06/tinubu-tax.jpg","Multiple taxation.","Passed June 2025, in force Jan 2026, single Nigeria Revenue Service.","Predictable tax.","https://nrs.gov.ng","nrs.gov.ng"],
 ["17. Local Government Autonomy","https://www.bellanaija.com/wp-content/uploads/2024/07/Supreme-Court-1.webp","Council funds controlled by states.","Supreme Court July 2024, funds directly to councils.","Grassroots projects.","https://supremecourt.gov.ng","supremecourt.gov.ng"],
 ["18. Digital Postcodes and ID","https://articles.connectnigeria.com/wp-content/uploads/2021/02/NIN-Registration-centre1.jpg","No digital postcode system.","First digital postcodes, NIMC Act 2026.","Logistics, e-commerce.","https://nimc.gov.ng","nimc.gov.ng"],
-["19. Regional Development Commissions","https://fmino.gov.ng/wp-content/uploads/2025/08/Egnr.-Abubakar-Momoh.jpg","Regions left behind.","Commissions for all zones, Ministry of Regional Development. Engr. Abubakar Momoh, Minister.","Regional infrastructure and jobs.","https://regionaldevelopment.gov.ng","regionaldevelopment.gov.ng"],
-["20. Cutting Cost of Governance","https://www.thetidenewsonline.com/wp-content/uploads/2025/06/FB_IMG_1750961968945_1.jpg","Waste, overlapping agencies.","Travel delegations cut 60%, Oronsaye approved, performance bonds.","More money for services.","https://sgf.gov.ng","sgf.gov.ng"]]]
+["19. Regional Development Commissions","https://fmino.gov.ng/wp-content/uploads/2025/08/Egnr.-Abubakar-Momoh.jpg","Regions left behind.","Commissions for all zones. Engr. Abubakar Momoh, Minister.","Regional infrastructure.","https://regionaldevelopment.gov.ng","regionaldevelopment.gov.ng"],
+["20. Cutting Cost of Governance","https://www.thetidenewsonline.com/wp-content/uploads/2025/06/FB_IMG_1750961968945_1.jpg","Waste, overlapping agencies.","Travel delegations cut 60%, Oronsaye approved, performance bonds.","More money for services.","https://sgf.gov.ng","sgf.gov.ng"]]],
+["Creating Business and Economic Opportunities","Investors, honest prices, one exchange rate, money in, money out, markets open.","https://thelensnews.com/wp-content/uploads/2024/08/tinubu_commissions_30_innoson_cng_powered_hybrid_buses_autojosh_1-1.jpg",[
+["21. Petrol Subsidy Removal","https://thewillnews.com/wp-content/uploads/2026/08/Fuel-Price-696x380.jpg","Subsidy cost ₦4.4tn in 2022, fraud and smuggling.","Ended. ₦15.8tn saved June 2023 to Dec 2025, shared to states and councils.","Fiscal space, local refining.","https://finance.gov.ng","finance.gov.ng"],
+["22. FX Unification, Backlog Cleared","https://newscentraltv.com/wp-content/uploads/2026/11/dollar-to-naira-transaction.webp","Many rates, gap over 60%, $7bn backlog trapped.","One rate, gap to single digits, backlog paid, repatriation restored. Reserves $34.4bn to about $54bn.","Import, export, repatriate profits.","https://cbn.gov.ng","cbn.gov.ng"],
+["23. CNG and Electric Vehicles","https://blog.petroleumprice.ng/wp-content/uploads/2024/09/CNG-2-petroleumprice.ng_-1024x683.jpg","11,500 CNG vehicles, about 7 stations in 2023.","Nearly 145,000 converted, 124+ stations, 415+ centres, 655 CNG buses, 40 EV buses, $2.6bn invested. Mandate expanded to EVs March 2026.","Gas, conversion kits, EV assembly, charging.","https://pci.gov.ng","pci.gov.ng"],
+["24. Stock Market, Securities Act, Global Indexes","https://oxfordbusinessgroup.com/wp-content/uploads/2022/08/NG_CM_Stock-exchange.jpg","Market about ₦30tn, outside global indexes.","About ₦159tn. Securities Act 2025. FTSE Frontier and J.P. Morgan return Sept 2026.","Shares, bonds, digital assets.","https://ngxgroup.com","ngxgroup.com"],
+["25. Stronger Banks, Capital Inflows","https://nigeriamedia.com.ng/wp-content/uploads/2026/03/b_320352.jpg","Weak bank capital, inflows $3.9bn in 2023.","33 banks raised ₦4.65tn. Inflows $23.2bn in 2025, FDI $4bn, highest since 2014.","Banking, lending, partnerships.","https://cbn.gov.ng","cbn.gov.ng"]]]
 ];
 let html='';
 intro.forEach(x=>html+=`<section class="page"><h2>${x[0]}</h2><div class="img"><img referrerpolicy="no-referrer" src="${x[1]}"></div><p>${x[2]}</p><div class="card">${x[3]}</div></section>`);
@@ -83,7 +86,7 @@ part[3].forEach(x=>html+=`<section class="page"><h2>${x[0]}</h2><div class="img"
 html+=`<section class="page"><h2>The 35 Reforms</h2>
 <div class="card">✅ Making Life Easier for Nigerians</div><div class="card">✅ Naija No Go Carry Last</div>
 <div class="card">✅ Protecting Our Health</div><div class="card">✅ Changing How Government Works</div>
-<div class="card">Creating Business and Economic Opportunities</div><div class="card">Building Nigeria's Infrastructure</div>
+<div class="card">✅ Creating Business and Economic Opportunities</div><div class="card">Building Nigeria's Infrastructure</div>
 <div class="card">Electricity</div><div class="card"><b>Investment Opportunities for Foreigners</b></div></section>`;
 book.insertAdjacentHTML('beforeend',html);
 const pics=[
