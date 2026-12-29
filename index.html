@@ -17,6 +17,10 @@ h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 .btn{background:#ffd700;border:0;padding:14px 24px;border-radius:30px;font-weight:bold;font-size:17px;margin:8px;cursor:pointer}
 .nav{text-align:center;padding:10px}.num{color:#fff;text-align:center}
 .card{background:#eef7ef;padding:16px;border-radius:14px;margin:12px 0}
+.before{background:#fdecec;padding:16px;border-radius:14px;margin:12px 0;border-left:6px solid #c0392b}
+.now{background:#e8f7ee;padding:16px;border-radius:14px;margin:12px 0;border-left:6px solid #006b3f}
+.part{background:#006b3f;color:#fff;text-align:center}
+.part h2{color:#ffd700;font-size:36px}
 .floatwrap{overflow:hidden;margin:20px -22px}
 .floatrow{display:flex;gap:14px;width:max-content;animation:floatmove 45s linear infinite}
 .floatrow figure{margin:0;width:210px}
@@ -48,11 +52,43 @@ h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 
 <section class="page"><h2>Food Is Rising</h2>
 <div class="img"><img src="https://assets.thenewhumanitarian.org/s3fs-public/styles/responsive_large/public/images/2008051528.jpg.webp?itok=jj1njFk3"></div>
-<p><b>Kano Dawanau Grain Market.</b> Bags of grain piled high, traders transacting. One of Africa's biggest grain markets, with vegetable, tomato, yam, onion, fish and cattle markets feeding 230 million people every day.</p>
+<p><b>Kano Dawanau Grain Market.</b> Bags of grain piled high, traders transacting. One of Africa's biggest grain markets, feeding 230 million people every day.</p>
 <div class="card">Agriculture, livestock, dairy, processing and storage.</div></section>
 
+<section class="page part"><p>PART 1 OF 7</p><h2>Making Life Easier for Nigerians</h2>
+<p>There are changes taking place in Nigeria that many Nigerians don't even know about.</p>
+<p>Read the BEFORE and the NOW. Don't be lazy about it. I've done the work for you.</p>
+<p><b>Let's dig in.</b></p></section>
+
+<section class="page"><h2>1. Contactless Passport Renewal</h2>
+<div class="img"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg6ZOyQ3nmIUlPfXUaYpGbpw9_fEIbkN0ZWAAvmZ4PwVsii88gQyTT_fLlerZa5n27-VItRAKe3LIF8bCpm4qdrBm_jwF4y0hf_y5xYU-A3NG-LMb7FwLNkJy8EWcRPVaGIQPFZgJJS3rM_FDmAddqCgeQPiKiGg5EzSVjWhChalyZOqP-jE4IQoboTiM/w410-h410/Passport%20Biometrics.jpg"></div>
+<div class="before"><b>BEFORE:</b> Nigerians abroad could apply and pay online but still had to travel to a passport office for biometrics. For some, that meant plane tickets, hotels and time off work.</div>
+<div class="now"><b>NOW:</b> Under Tinubu, the Ministry of Interior introduced contactless passport renewal in 2024. Eligible Nigerians abroad can now renew from home.</div></section>
+
+<section class="page"><h2>2. Remote BVN Enrolment</h2>
+<div class="img"><img src="https://briefingbrew.com/wp-content/uploads/2025/05/130D091D-7532-4239-85E4-8D94B1ACE632.webp"></div>
+<div class="before"><b>BEFORE:</b> If you lived abroad and needed a Bank Verification Number (BVN), you had to travel to a designated centre.</div>
+<div class="now"><b>NOW:</b> Under Tinubu, the CBN and NIBSS introduced remote BVN enrolment on May 13, 2025. Eligible Nigerians abroad can now obtain their BVN from home.</div></section>
+
+<section class="page"><h2>3. Consumer Credit Through CREDICORP</h2>
+<div class="img"><img src="https://blacktalker.com.ng/wp-content/uploads/2026/12/SPARK-CRED-1.jpeg"></div>
+<div class="before"><b>BEFORE:</b> If you needed a loan to buy something, you largely depended on whatever terms individual lenders offered.</div>
+<div class="now"><b>NOW:</b> Tinubu approved the consumer credit scheme in April 2024 to help eligible Nigerians buy what they need through participating lenders and pay over time.</div></section>
+
+<section class="page"><h2>4. More Affordable Mortgages</h2>
+<div class="img"><img src="https://democracyradio.ng/wp-content/uploads/2024/12/IMG-20241231-WA0060.jpg"></div>
+<div class="before"><b>BEFORE:</b> High interest rates and short repayment periods put mortgages beyond the reach of many Nigerians.</div>
+<div class="now"><b>NOW:</b> Tinubu's administration introduced the MOFI Real Estate Investment Fund. Eligible Nigerians can get mortgages with up to 25 years to pay them back.</div></section>
+
+<section class="page"><h2>5. Protection of Your Personal Information</h2>
+<div class="img"><img src="https://techpoint.africa/wp-content/uploads/2023/06/Featured-image.png.webp"></div>
+<div class="before"><b>BEFORE:</b> Nigeria had regulations protecting personal information.</div>
+<div class="now"><b>NOW:</b> Tinubu signed the Nigeria Data Protection Act in June 2023, giving your personal information stronger protection under the law. If an organisation mishandles it, you can report it to the Nigeria Data Protection Commission.</div>
+<p>Passport renewal, banking, buying on credit, owning a home and protecting your information. How many did you know about?</p>
+<p><b>Coming next: Part 2 — Investing in Our Young People.</b></p></section>
+
 <section class="page"><h2>The 35 Reforms</h2>
-<div class="card">Part 1: Making Life Easier for Nigerians</div>
+<div class="card">✅ Part 1: Making Life Easier for Nigerians</div>
 <div class="card">Part 2: Naija No Go Carry Last</div>
 <div class="card">Part 3: Protecting Our Health</div>
 <div class="card">Part 4: Changing How Government Works</div>
@@ -83,7 +119,6 @@ const pics=[
 ];
 document.getElementById('floatRow').innerHTML=[...pics,...pics].map(x=>`<figure><img src="${x[1]}"><figcaption>${x[0]}</figcaption></figure>`).join('');
 let h=0;setInterval(()=>{h=(h+1)%pics.length;heroImg.src=pics[h][1];heroCap.textContent=pics[h][0]},3500);
-
 let p=0,pages=document.querySelectorAll('.page');
 function show(){pages.forEach((x,i)=>x.classList.toggle('active',i==p));
 num.textContent='Page '+(p+1)+' of '+pages.length;
