@@ -16,7 +16,8 @@ h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.18) translateX(-18px)}}
 #heroCap{position:absolute;left:12px;bottom:12px;background:#000a;color:#fff;padding:8px 14px;border-radius:20px;font-weight:bold}
 .btn{background:#ffd700;border:0;padding:14px 20px;border-radius:30px;font-weight:bold;font-size:16px;margin:6px;cursor:pointer}
-.homebtn{background:#fff;color:#006b3f}.nav{text-align:center;padding:10px}.num{color:#fff;text-align:center}
+.homebtn{background:#fff;color:#006b3f}.wabtn{background:#25d366;color:#fff}
+.nav{text-align:center;padding:10px}.num{color:#fff;text-align:center}
 .card{background:#eef7ef;padding:16px;border-radius:14px;margin:12px 0}
 .before{background:#fdecec;padding:16px;border-radius:14px;margin:12px 0;border-left:6px solid #c0392b}
 .now{background:#e8f7ee;padding:16px;border-radius:14px;margin:12px 0;border-left:6px solid #006b3f}
@@ -41,7 +42,9 @@ h1{font-size:42px;line-height:1.1}h2{color:#006b3f}.cover h2{color:#ffd700}
 <div class="img"><img id="heroImg" src="https://rexclarkeadventures.com/wp-content/uploads/2024/10/Zuma-Rock-Nigeria-jpg.webp"><span id="heroCap">Zuma Rock</span></div>
 <p>Tinubu's Nigeria: Where We Were and Where We Are Now<br>35 reforms with evidence, and the investment opportunities they have opened.</p>
 <div class="floatwrap"><div class="floatrow" id="floatRow"></div></div>
-<p>Created by<br><b>JAK BAYETI</b><br>3rd Floor, Mary Plaza, Ganaja Roundabout</p>
+<p>Created by<br><b>JAK BAYETI</b><br>3rd Floor, Mary Plaza, Ganaja Roundabout<br>09139012927</p>
+<div><a href="https://wa.me/?text=Nigeria%20Rising%3A%20The%20%24750%20Billion%20Opportunity%20%F0%9F%87%B3%F0%9F%87%AC%0A35%20reforms%2C%20230%20million%20customers%2C%20one%20gateway%20to%20Africa.%0Ahttps%3A%2F%2Fafrica-rising.vercel.app" target="_blank"><button class="btn wabtn">💬 Share on WhatsApp</button></a>
+<a href="https://wa.me/2349139012927?text=Hello%20JAK%20BAYETI%2C%20I%20saw%20Nigeria%20Rising" target="_blank"><button class="btn wabtn">📱 Chat JAK BAYETI</button></a></div>
 <div><button class="btn" onclick="move(-1)">👈 Previous</button><button class="btn homebtn" onclick="goHome()">🏠 Homepage</button><button class="btn" onclick="move(1)">Next Page 👉</button></div>
 </section></div>
 <div class="num" id="num"></div>
@@ -118,7 +121,9 @@ invest.forEach(x=>html+=`<section class="page"><h2>${x[0]}</h2><div class="img">
 html+=`<section class="page cover"><h1>Nigeria Rising</h1><h2>Come and Build With Us</h2>
 <div class="img"><img src="https://rexclarkeadventures.com/wp-content/uploads/2024/10/Zuma-Rock-Nigeria-jpg.webp"></div>
 <p>230 million customers. One gateway to Africa.<br>The $750 Billion Opportunity is open.</p>
-<p>Created by<br><b>JAK BAYETI</b><br>3rd Floor, Mary Plaza, Ganaja Roundabout</p>
+<p>Created by<br><b>JAK BAYETI</b><br>3rd Floor, Mary Plaza, Ganaja Roundabout<br>09139012927</p>
+<div><a href="https://wa.me/?text=Nigeria%20Rising%3A%20The%20%24750%20Billion%20Opportunity%20%F0%9F%87%B3%F0%9F%87%AC%0Ahttps%3A%2F%2Fafrica-rising.vercel.app" target="_blank"><button class="btn wabtn">💬 Share on WhatsApp</button></a>
+<a href="https://wa.me/2349139012927?text=Hello%20JAK%20BAYETI%2C%20I%20saw%20Nigeria%20Rising" target="_blank"><button class="btn wabtn">📱 Chat JAK BAYETI</button></a></div>
 <button class="btn homebtn" onclick="goHome()">🏠 Back to Homepage</button></section>`;
 book.insertAdjacentHTML('beforeend',html);
 const pics=[
